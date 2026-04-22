@@ -1,0 +1,46 @@
+{
+  "name": "openeuler-portal-mcp",
+  "version": "0.0.1-rc.7",
+  "description": "openEuler Portal MCP server - 提供openEuler官网相关信息的查询功能",
+  "main": "dist/index.mjs",
+  "module": "dist/index.mjs",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs"
+  },
+  "bin": {
+    "openeuler-portal-mcp": "dist/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:sse": "node src/index.js --sse",
+    "start:stdio": "node src/index.js",
+    "build": "esbuild src/index.js --bundle --platform=node --format=esm --outfile=dist/index.mjs --packages=external",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "mcp",
+    "openEuler",
+    "server"
+  ],
+  "author": "sig-OpenDesign",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://atomgit.com/openeuler/openEuler-portal-mcp.git"
+  },
+  "bugs": {
+    "url": "https://atomgit.com/openeuler/openEuler-portal-mcp.git/issues"
+  },
+  "homepage": "https://atomgit.com/openeuler/openEuler-portal-mcp.git#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
