@@ -803,16 +803,6 @@ SSE 模式提供以下端点：
 - `http://localhost:3000/message` - 消息处理端点
 - `http://localhost:3000/health` - 健康检查端点
 
-### Docker 部署
-
-```bash
-# 构建镜像
-docker build -t openeuler-portal-mcp .
-
-# 运行容器（SSE 模式）
-docker run -p 3000:3000 openeuler-portal-mcp
-```
-
 ## 本地开发
 
 ```bash
@@ -884,8 +874,9 @@ openeuler-portal-mcp/
 │   ├── getIssueInfo.test.js        # 社区 Issue 查询测试
 │   └── getPullRequestInfo.test.js  # 社区 PR 查询测试
 ├── docs/                           # 文档目录
+│   ├── ARCHITECTURE.md             # 项目架构文档
+│   ├── TOOL_SELECTION.md           # 工具选择说明
 ├── package.json
-├── Dockerfile
 └── README.md
 ```
 
